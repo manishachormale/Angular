@@ -1,0 +1,70 @@
+.container {
+  width: 80%;
+  margin: auto;
+  padding: 20px;
+}
+
+.form-section {
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+}
+
+button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.counter-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.count {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+
+}
+
+  .buttons button {
+    min-width: 80px;
+    background-color: blue;
+    color: white;
+    cursor: pointer;
+  }
+
+.minus-btn {
+  background-color: #ff0000;
+  color: white;
+}
+
+.reset-btn {
+  background-color: orange;
+  color: white;
+}
+
+.plus-btn {
+  background-color: green;
+  color: white;
+}
